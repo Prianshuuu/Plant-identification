@@ -12,7 +12,7 @@ export default function AboutPage() {
   usePageTitle("About")
   return (
     <section className="container mx-auto max-w-3xl px-4 py-12">
-      <h1 className="text-4xl font-bold">About PlantID</h1>
+      <h1 className="text-4xl font-bold">About PlantID 🌿</h1>
       <p className="mt-4 text-lg text-muted-foreground">
         PlantID helps people name the plants around them and look after the ones they bring home. We pair AI image
         recognition with a botanical database so you get an answer, and the context to act on it.
